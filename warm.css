@@ -90,9 +90,9 @@ body{background:#eadcc2;color:var(--ink)}body:before{opacity:.08;background-imag
 .intro-bottom{display:block;font:8px/1.5 var(--serif);letter-spacing:2px;color:#8e704a;margin-top:13px;direction:ltr}
 
 /* Envelope artwork */
-.invitation-wrapper .hero-save{margin-bottom:248px}
+.invitation-wrapper .hero-save{margin-bottom:292px}
 .couple-card img{
-  height:auto;aspect-ratio:309/467;object-fit:cover;object-position:50% 50%;
+  height:auto;aspect-ratio:720/1280;object-fit:cover;object-position:50% 18%;
   filter:none;
 }
 
